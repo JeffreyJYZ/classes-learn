@@ -1,0 +1,17 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@types/node": "^24.10.1"
+	},
+	"name": "classes",
+	"version": "1.0.0",
+	"description": "",
+	"main": "classes.js",
+	"devDependencies": {},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC"
+}
